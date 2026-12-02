@@ -30,7 +30,7 @@ def calculate_top3(freq):
     return top_3[:3]
 
 
-def main() -> int:
+def main():
     data = read(sys.argv[1])
     # print(data)
 

@@ -30,7 +30,7 @@ def calculate_min3(freq):
     return min_3[:3]
 
 
-def main() -> int:
+def main():
     data = read(sys.argv[1])
     # print(data)
 
